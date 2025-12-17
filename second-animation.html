@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>running-ball</title>
+    <style>
+        .frame {
+            position: relative;
+            border: 2px solid;
+
+            margin: auto;
+            width: 500px;
+            height: 500px;
+
+
+
+        }
+
+        .key {
+            position: relative;
+
+            font-size: 20px;
+
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            color: #fff;
+            background-color: #ca2b2b;
+            animation: run 2s  ease-in-out infinite ;
+            animation-fill-mode: forwards;
+            
+        }
+        @keyframes run{
+            0%{
+              top:0px;
+              left: 250px;
+            }
+            20%{
+                left:0px;
+                top: 250px;
+            }
+            40%{
+                top: 460px;
+                left: 250px;
+            }
+            60%{
+                left: 460px;
+                top: 250px;
+            }
+            80%
+            {
+                top: 0px;
+                left: 250px;
+            }
+            100%
+            {
+                top: 0px;
+                left: 250px;
+            }
+
+        }
+    </style>  
+    </head>
+    <body>
+        <div class="frame">
+            <div class="key"></div>
+        </div>
+    </body>
+    </html>  

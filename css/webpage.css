@@ -1,0 +1,153 @@
+
+input.search {
+    padding-right: 74px;
+    border: none;
+}
+.camps {
+    display: flex;
+    gap: 48%;
+    padding-top: 30px;
+}
+button.all {
+    border: none;
+    padding: 7px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+}
+button.upcome{
+    border: none;
+    padding: 7px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+}
+button.complete {
+    border: none;
+    padding: 7px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+}
+img.beach {
+    width: 100%;
+    vertical-align: middle;
+    border-radius: 17px 18px 0px 0px;
+    height: 194px;
+    object-fit: cover;
+}
+p.surfing {
+    margin-top: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+h1.surf {
+    font-size: 26px;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+p.para-surf {
+    font-weight: 500;
+    color: #747474;
+    font-size: 15px;
+    margin-top: 0px;
+    line-height: 22px;
+}
+h5.week {
+    margin-top: 22px;
+}
+span.duration {
+    padding-left: 7px;
+    color: #747474;
+    font-size: 15px;
+}
+.enjoy {
+    border: 2px solid rgba(122, 115, 115, 0.34);
+    border-radius: 20px;
+    padding-bottom: 30px;
+    background: #fff;
+}
+.weeek .fa{
+    color: #d64747;
+}
+.week .fa{
+    color: #d64747;
+}
+.content {
+    padding-left: 15px;
+}
+span.durat {
+    padding-left: 17px;
+    color: #747474;
+}
+
+section.surf-camp
+ {
+    padding-top: 24px;
+    background: #f5f5f5;
+}
+h1.title {
+    font-weight: 700;
+    font-size: 34px;
+}
+input.search {
+    font-size: 14px;
+    padding: 8px 101px 8px 10px;
+    border-radius: 6px;
+}
+img.photo {
+    width: 30px;
+    border-radius: 20px;
+}
+ul.away {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    font-size: 17px;
+    font-weight: 600;
+}
+.my-camps {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 18px;
+    background-color: rgb(245, 245, 245);
+}
+button.serarch-camps {
+    padding: 6px 11px 6px 11px;
+    border: none;
+    border-radius: 13px;
+    background-color: #0c0c0c;
+    color: #fff;
+}
+.human {
+    padding-right: 37px;
+}
+
+.details a {
+    color: #747474;
+    font-weight: 600;
+    font-size: 18px;
+}
+button.chat {
+    border: none;
+    background-color: #000000;
+    color: #b5a8a8;
+    border-radius: 8px;
+}
+
+.view
+{
+    display: flex;
+    justify-content: end;
+    gap: 24px;
+    padding-right: 20px;
+    margin-top: 30px;
+}
+section.surf-camp .col-md-4 {
+    padding: 5px;
+}
+.away a {
+    color: #0c0a0a;
+    text-decoration: underline;
+}

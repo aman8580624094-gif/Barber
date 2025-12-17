@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id = "on">click</button>
+    <div id = "none">
+        <h1 id="bulb" style="border: 2px solid ; width:60px; height:60px; border-radius: 50%; background-color:yellow ;"></h1>
+    </div>
+    
+</body>
+<script>
+    let bulb = document.getElementById("on")
+    let a =document.getElementById("bulb")
+
+    let c = 0
+    
+    bulb.addEventListener("mouseout" , function (){
+    if(c==0){
+        a.style.backgroundColor = "#fff"
+        console.log("clickedon")
+     c = 2
+        return ss
+    
+    }
+    else{
+      a.style.background = "yellow"
+      console.log("clickedon")
+      c = 0
+        }
+    })
+</script>
+</html>
